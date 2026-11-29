@@ -15,7 +15,7 @@
     "demo-audit": "npm run build && node dist/bench/demo.js"
   },
   "devDependencies": {
-    "@types/node": "^22.20.5",
+    "@types/node": "^22.20.7",
     "typescript": "~5.9.3"
   }
 }
